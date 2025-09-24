@@ -1,0 +1,43 @@
+# Student Record Management System
+
+## 📌 Overview
+This is a simple CLI-based Java project that manages student records. It supports basic CRUD operations such as **Add, View, Update, and Delete**. The program uses an `ArrayList` to store student details (ID, Name, Marks) and provides a menu-driven interface for interaction.
+
+---
+
+## 🚀 Features
+- Add a new student with ID, name, and marks
+- View all student records
+- Update student marks by ID
+- Delete a student by ID
+- Exit option to terminate program
+
+---
+
+## 🛠️ Technologies Used
+- Java (JDK 8 or higher)
+- IntelliJ IDEA / VS Code / Eclipse
+- Command Line Interface
+
+---
+
+## ▶️ How to Run
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/your-username/StudentManagementSystem.git
+Open the project in IntelliJ IDEA (or any Java IDE).
+
+Make sure src is marked as Sources Root.
+
+Run the StudentManagementSystem.java file.
+
+Use the menu in the console to interact with the system.
+
+Sample Output
+
+1. Add Student
+2. View Students
+3. Update Student
+4. Delete Student
+5. Exit
+Choose:
